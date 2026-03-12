@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>HTML Tags Project</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Robotics Club</h2>
+
+<ul>
+
+<li><a href="#figure">Figure</a></li>
+
+<li><a href="#picture">Picture</a></li>
+
+<li><a href="#map">Map</a></li>
+
+<li><a href="#video">Video</a></li>
+
+<li><a href="#embed">Embed</a></li>
+
+<li><a href="#template">Template</a></li>
+
+</ul>
+
+</nav>
+
+
+<header>
+
+<h1>HTML Tags Demonstration</h1>
+
+<p>This page shows examples of important HTML tags.</p>
+
+</header>
+
+
+<section id="figure">
+
+<h2>Figure & Figcaption</h2>
+
+<figure>
+
+<img src="https://picsum.photos/300">
+
+<figcaption>Robot example image</figcaption>
+
+</figure>
+
+</section>
+
+
+<section id="picture">
+
+<h2>Picture Tag</h2>
+
+<picture>
+
+<source media="(min-width:650px)" srcset="https://picsum.photos/600">
+
+<img src="https://picsum.photos/300">
+
+</picture>
+
+</section>
+
+
+<section id="map">
+
+<h2>Image Map</h2>
+
+<img src="https://picsum.photos/400/200" usemap="#testmap">
+
+<map name="testmap">
+
+<area shape="rect" coords="0,0,200,200" href="https://google.com">
+
+<area shape="rect" coords="200,0,400,200" href="https://wikipedia.org">
+
+</map>
+
+</section>
+
+
+<section id="video">
+
+<h2>Video with Track</h2>
+
+<video width="400" controls>
+
+<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+
+<track src="subtitles.vtt" kind="subtitles" srclang="en">
+
+</video>
+
+</section>
+
+
+<section id="embed">
+
+<h2>Embed Example</h2>
+
+<embed src="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" width="400" height="300">
+
+</section>
+
+
+<section id="template">
+
+<h2>Template + JavaScript</h2>
+
+<button onclick="addCard()">Add Message</button>
+
+<div id="container"></div>
+
+
+<template id="cardTemplate">
+
+<div class="card">
+
+<p>Welcome to Robotics Club 🤖</p>
+
+</div>
+
+</template>
+
+</section>
+
+
+<footer>
+
+<p>HTML Homework - Robotics Club</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
